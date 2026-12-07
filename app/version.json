@@ -1,0 +1,24 @@
+{
+  "version": "2.8.0",
+  "base": "2.7.1 trayicon_sharp",
+  "runtime_changed": true,
+  "assets_changed": true,
+  "fixes": [
+    "七组新增动作不再从低分辨率总览图放大，改用工程内清晰512×512主素材重组",
+    "WPF图像缩放模式改为HighQuality",
+    "自由活动默认改为活跃：等待间隔更短、动作占比更高",
+    "随机走路加入速度、时长、途中变速和小概率掉头",
+    "随机动作避免连续重复最近两种动作",
+    "新增自由活动频率：安静/普通/活跃",
+    "自动睡觉由50秒延长到120秒用户无操作"
+  ],
+  "recomposed_action_counts": {
+    "salute": 6,
+    "shy": 6,
+    "think": 6,
+    "happy": 6,
+    "sit": 6,
+    "eat": 6,
+    "sleepy": 7
+  }
+}

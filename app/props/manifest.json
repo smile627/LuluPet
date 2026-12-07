@@ -1,0 +1,98 @@
+{
+  "name": "噜噜道具素材库 V1",
+  "version": "v1",
+  "canvas": "variable, transparent PNG",
+  "style": "soft cute 3D props matching Lulu",
+  "items": {
+    "mouse": {
+      "cn": "鼠标",
+      "file": "mouse.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    },
+    "pillow": {
+      "cn": "枕头",
+      "file": "pillow.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    },
+    "box": {
+      "cn": "纸箱",
+      "file": "box.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    },
+    "umbrella": {
+      "cn": "雨伞",
+      "file": "umbrella.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    },
+    "bowl": {
+      "cn": "饭碗",
+      "file": "bowl.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    },
+    "blanket": {
+      "cn": "小被子",
+      "file": "blanket.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    },
+    "toy_orange": {
+      "cn": "小橘子玩偶",
+      "file": "toy_orange.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    },
+    "mug": {
+      "cn": "马克杯",
+      "file": "mug.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    },
+    "snack_bag": {
+      "cn": "零食袋",
+      "file": "snack_bag.png",
+      "size": [
+        1254,
+        1254
+      ],
+      "mode": "RGBA",
+      "transparent_background": true
+    }
+  }
+}

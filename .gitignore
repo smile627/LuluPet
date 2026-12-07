@@ -1,0 +1,6 @@
+# Runtime logs and local system files
+/app/logs/
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
